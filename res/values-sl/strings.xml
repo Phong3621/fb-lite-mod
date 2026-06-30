@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="__external__drag_handle_dismiss_description">Opusti</string>
+    <string name="__external__external_app_interstitial_dialog_body">Stran, ki si jo ogleduješ, poskuša odpreti zunanjo aplikacijo. Ali želiš nadaljevati?</string>
+    <string name="__external__external_app_interstitial_dialog_title">Zapustil/-a boš našo aplikacijo</string>
+    <string name="__external__external_share_intent_label">Dodaj v Lite</string>
+    <string name="accessibility_link_role">Povezava</string>
+    <string name="audio_player_content_description">Predvajalnik zvoka</string>
+    <string name="audio_player_percentage_description">%1$d %%</string>
+    <string name="common_google_play_services_unknown_issue">Aplikacija %1$s ima težave s storitvami Google Play. Poskusite znova.</string>
+    <string name="dialog_cancel">Prekliči</string>
+    <string name="dialog_ok">V redu</string>
+    <string name="external_share_to_groups_intent_label">Tvoje skupine</string>
+    <string name="external_share_to_messaging_intent_label">Sporočanje</string>
+    <string name="external_share_to_story_intent_label">Tvoja zgodba</string>
+</resources>

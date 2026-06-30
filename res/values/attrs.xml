@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="activeWindowColor" format="color" />
+    <attr name="colorControlActivated" format="color" />
+    <attr name="colorPullToRefreshBackground" format="color" />
+    <attr name="colorPullToRefreshForeground" format="color" />
+    <attr name="colorSwitchThumbNormal" format="color" />
+    <attr name="cornerRadius" format="dimension" />
+    <attr name="defaultFilledColor" format="color" />
+    <attr name="defaultUnfilledColor" format="color" />
+    <attr name="enablePinchZoom" format="boolean" />
+    <attr name="fastScrollEnabled" format="boolean" />
+    <attr name="fastScrollHorizontalThumbDrawable" format="reference" />
+    <attr name="fastScrollHorizontalTrackDrawable" format="reference" />
+    <attr name="fastScrollVerticalThumbDrawable" format="reference" />
+    <attr name="fastScrollVerticalTrackDrawable" format="reference" />
+    <attr name="initialCameraFacing">
+        <enum name="back" value="0" />
+        <enum name="front" value="1" />
+    </attr>
+    <attr name="layoutManager" format="string" />
+    <attr name="loadingBarBackgroundColor" format="color" />
+    <attr name="lockMediaOrientation" format="boolean" />
+    <attr name="loopVideo" format="boolean" />
+    <attr name="photoCaptureQuality">
+        <enum name="deactivated" value="3" />
+        <enum name="high" value="0" />
+        <enum name="low" value="2" />
+        <enum name="medium" value="1" />
+    </attr>
+    <attr name="preferredCameraApi">
+        <enum name="camera1" value="1" />
+        <enum name="camera2" value="2" />
+    </attr>
+    <attr name="recyclerViewStyle" format="reference" />
+    <attr name="reverseLayout" format="boolean" />
+    <attr name="scrubbingHandleWidth" format="dimension" />
+    <attr name="seekBarTrackHeight" format="dimension" />
+    <attr name="segmentColor" format="color" />
+    <attr name="segmentPadding" format="dimension" />
+    <attr name="segmentSpacing" format="dimension" />
+    <attr name="segmentWidth" format="dimension" />
+    <attr name="showLoadingText" format="boolean" />
+    <attr name="showVideoControls" format="boolean" />
+    <attr name="singleTapGesture">
+        <flag name="disabled" value="0x00000000" />
+        <flag name="focus" value="0x00000001" />
+        <flag name="metering" value="0x00000002" />
+    </attr>
+    <attr name="spanCount" format="integer" />
+    <attr name="stackFromEnd" format="boolean" />
+    <attr name="swipeRefreshLayoutProgressSpinnerBackgroundColor" format="color" />
+    <attr name="videoBackgroundColor" format="color" />
+    <attr name="videoCaptureQuality">
+        <enum name="deactivated" value="3" />
+        <enum name="high" value="0" />
+        <enum name="low" value="2" />
+        <enum name="medium" value="1" />
+    </attr>
+</resources>

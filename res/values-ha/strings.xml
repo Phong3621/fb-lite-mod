@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="__external__drag_handle_dismiss_description">Kora</string>
+    <string name="__external__external_app_interstitial_dialog_body">Shafin yanar gizon da kake dubawa yana ƙoƙarin buɗe manhajar waje, Kana son ci gaba?</string>
+    <string name="__external__external_app_interstitial_dialog_title">Kana fita daga maanhajarmu</string>
+    <string name="__external__external_share_intent_label">Ƙara a Lite</string>
+    <string name="accessibility_link_role">Kafa</string>
+    <string name="audio_player_content_description">"Na'urar kunna sauti"</string>
+    <string name="audio_player_percentage_description">%1$d cikin ɗari</string>
+    <string name="dialog_cancel">Soke</string>
+    <string name="dialog_ok">YA YI</string>
+    <string name="external_share_to_groups_intent_label">Ƙungiyoyinka</string>
+    <string name="external_share_to_messaging_intent_label">Aikawa da saƙo</string>
+    <string name="external_share_to_story_intent_label">Labarinka</string>
+</resources>

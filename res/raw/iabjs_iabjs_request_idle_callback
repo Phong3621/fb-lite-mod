@@ -1,0 +1,1 @@
+!function(){try{if(window.self!==window.top)return}catch(e){return}window.requestIdleCallback((function(){window.iabjs_unified_bridge.postMessage(JSON.stringify({method:"iabjs_idle_callback",payload:{},nonce:window.__iabjs_unified_bridge_nonce}))}))}()

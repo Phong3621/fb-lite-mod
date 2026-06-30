@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="__external__drag_handle_dismiss_description">បោះបង់</string>
+    <string name="__external__external_app_interstitial_dialog_body">គេហទំព័រដែលអ្នកកំពុងមើលកំពុងព្យាយាមបើកកម្មវិធីខាងក្រៅ។ តើអ្នកចង់បន្តទេ?</string>
+    <string name="__external__external_app_interstitial_dialog_title">អ្នកកំពុងចាកចេញពីកម្មវិធីរបស់យើង</string>
+    <string name="__external__external_share_intent_label">បន្ថែមចូល Lite</string>
+    <string name="accessibility_link_role">តំណ</string>
+    <string name="audio_player_content_description">ស្រទាប់សំឡេង</string>
+    <string name="common_google_play_services_unknown_issue">%1$s កំពុងមានបញ្ហាជាមួយសេវាកម្មរបស់ Google Play ។ សូមព្យាយាមម្តងទៀតនៅពេលក្រោយ។</string>
+    <string name="dialog_cancel">បោះបង់​</string>
+    <string name="dialog_ok">យល់ព្រម</string>
+    <string name="external_share_to_groups_intent_label">ក្រុមរបស់អ្នក</string>
+    <string name="external_share_to_messaging_intent_label">ការ​ផ្ញើសារ</string>
+    <string name="external_share_to_story_intent_label">រឿង​របស់​អ្នក</string>
+</resources>

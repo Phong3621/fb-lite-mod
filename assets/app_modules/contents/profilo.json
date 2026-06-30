@@ -1,0 +1,9 @@
+{
+  "assets/profilo/armeabi-v7a/libc++_demangle.so": "3da8ba37509e20cd1c26e0fe7a74c5124a8335438ac8709250ac28d2ddaaab18",
+  "assets/profilo/armeabi-v7a/libeverythingmerged_profilo.so": "7fe273bc4cbe603037d3688f9a2fac12037edbfb0958832415b1e6a5917650e9",
+  "assets/profilo/libs.txt": "b4430108575a1cdff8d9197ed8891aeb8868352e6ec14fe0d4e84b8365e6084e",
+  "assets/profilo/metadata.txt": "3405c896593dcda099eece4f79a7ad95c8ebda22d65d72135ca02168358fb7c5",
+  "assets/profilo/store-0.dex.spo": "404cd575204472cfa981328caa73687ba6d8f2cc9d6e1689d0d25a2fbdd53af5",
+  "assets/profilo/x86/libc++_demangle.so": "b9f38e04ca5f70e886ce5462e6aa753fc6eae80c1f877b7eb7aaab472678b5c4",
+  "assets/profilo/x86/libeverythingmerged_profilo.so": "70854030f85c0a830e1f0e4530eff8001435b03a1b2a3d721f8e78b97aa7faab"
+}

@@ -1,0 +1,3 @@
+.superpack_files 1
+.superpack_extension spo
+secondary-1.dex b38ec431a6004f14dc33203964efdcee34af2d02 secondary.dex01.Canary

@@ -1,0 +1,17 @@
+{
+  "assets/shared_fizz_ms_profilo/armeabi-v7a/libc++_streams.so": "56df5496e884a8dfd5f9d47a0fa1413559e8511801094d14f51ce3a3eae90875",
+  "assets/shared_fizz_ms_profilo/armeabi-v7a/libeverythingmerged_shared_fizz_ms_profilo.so": "0d21d1dc5b8425fb14469073881695d749da6930203cb2ea9f45920a562ffacd",
+  "assets/shared_fizz_ms_profilo/armeabi-v7a/libeverythingmerged_shared_fizz_ms_profilo_1.so": "9a943b8250bd2d833b769b0fb1fd474d5800f590284db241d56576f652a9a5a7",
+  "assets/shared_fizz_ms_profilo/armeabi-v7a/libfb.so": "3c6ad2aff3ccc27592f25f6576e4021860d0e705183294288d8ac83fea3de719",
+  "assets/shared_fizz_ms_profilo/armeabi-v7a/libfbjni.so": "71ba2a1dda5150d5b9f1effb6268d45196aaef63d12487cd3f1a5e8d8accafdb",
+  "assets/shared_fizz_ms_profilo/armeabi-v7a/libfbsofterror.so": "27a1aa66a828c5cc05dd45607358368daf0f7027019d3ac457a1945645bccb05",
+  "assets/shared_fizz_ms_profilo/libs.txt": "ea4aa2aa1ee3b362ec7f6e2f5d3ac663a2d6e4cf57ed8e8d1a4f1ed41e78886a",
+  "assets/shared_fizz_ms_profilo/metadata.txt": "95d7400beca3b2eba2b5f6221f4d5af5c9fa9b98a17938ae6cae0e0a1f441c3c",
+  "assets/shared_fizz_ms_profilo/store-0.dex.spo": "7dc9ddf240f84ceec0219a8052120f032f23f77e855aa1a9189c07f1ef25936d",
+  "assets/shared_fizz_ms_profilo/x86/libc++_streams.so": "33caa3c244f720bd4bd30665cd8dfc7446b21d1f6bb8cce439d3daa6d5f41968",
+  "assets/shared_fizz_ms_profilo/x86/libeverythingmerged_shared_fizz_ms_profilo.so": "1b8b4ec0140534b61dcf806642fe8d24de7cb66872ebffbc6b8ba72f9b3cdb80",
+  "assets/shared_fizz_ms_profilo/x86/libeverythingmerged_shared_fizz_ms_profilo_1.so": "df47c2d00de3fd07ce15fe2eb1f24a77202254b199c2d5e5b8d35b51bbdaa96d",
+  "assets/shared_fizz_ms_profilo/x86/libfb.so": "25dddfda1328eb157e7abd86ab21e51238726d973253cd84f3bca70a21d35988",
+  "assets/shared_fizz_ms_profilo/x86/libfbjni.so": "5cd5935259852719f56d6aa36c4b19eaf832aee288695b697dd370ca6f44d7c1",
+  "assets/shared_fizz_ms_profilo/x86/libfbsofterror.so": "a5b1debd7fba4fbd0a610786061df63b12b88d0f17a826fbb695865a7f9334cf"
+}

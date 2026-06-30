@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="A_splashScreenTheme" parent="@style/splashScreenTheme" />
+    <style name="Bloks_BottomSheetDialog">
+        <item name="android:windowBackground">@color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+    </style>
+    <style name="CdsCalendarDatePickerDialogDark" parent="@android:style/Theme.DeviceDefault.Dialog" />
+    <style name="CdsCalendarDatePickerDialogLight" parent="@android:style/Theme.DeviceDefault.Light.Dialog" />
+    <style name="CdsSpinnerDatePicker" parent="@android:style/Widget.DeviceDefault.DatePicker">
+        <item name="android:datePickerMode">spinner</item>
+    </style>
+    <style name="CdsSpinnerDatePickerDialogDark" parent="@android:style/Theme.Holo.Dialog">
+        <item name="android:textColorPrimary">@color/cds_gray_02</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:datePickerStyle">@style/CdsSpinnerDatePicker</item>
+        <item name="android:colorControlNormal">@color/cds_gray_02</item>
+    </style>
+    <style name="CdsSpinnerDatePickerDialogLight" parent="@android:style/Theme.Holo.Light.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:datePickerStyle">@style/CdsSpinnerDatePicker</item>
+    </style>
+    <style name="CdsSpinnerTimePicker">
+        <item name="android:timePickerMode">spinner</item>
+    </style>
+    <style name="CdsSpinnerTimePickerDialogDark" parent="@android:style/Theme.Holo.Dialog">
+        <item name="android:textColorPrimary">@color/cds_gray_02</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:colorControlNormal">@color/cds_gray_02</item>
+        <item name="android:timePickerStyle">@style/CdsSpinnerTimePicker</item>
+    </style>
+    <style name="CdsSpinnerTimePickerDialogLight" parent="@android:style/Theme.Holo.Light.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:timePickerStyle">@style/CdsSpinnerTimePicker</item>
+    </style>
+    <style name="DarkRectangleAlertDialog" parent="@android:style/Theme.DeviceDefault.Dialog">
+        <item name="android:windowBackground">@drawable/popup_background_rectangle_corners_dark</item>
+        <item name="android:textColor">@color/fds_primary_text_dark</item>
+        <item name="android:windowMinWidthMajor">85.0%</item>
+        <item name="android:windowMinWidthMinor">85.0%</item>
+    </style>
+    <style name="FBLiteThemeBase" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:colorControlActivated">@color/fds_blue_50</item>
+        <item name="colorControlActivated">@color/fds_blue_50</item>
+        <item name="colorPullToRefreshBackground">@color/white</item>
+        <item name="colorPullToRefreshForeground">@color/swipe_refresh_color</item>
+        <item name="colorSwitchThumbNormal">@color/switch_light</item>
+    </style>
+    <style name="LiteFacebookSilentActivity" parent="@android:style/Theme">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:windowEnterAnimation">@null</item>
+        <item name="android:windowExitAnimation">@null</item>
+        <item name="android:windowShowAnimation">@null</item>
+        <item name="android:windowHideAnimation">@null</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowEnterTransition">@null</item>
+        <item name="android:windowExitTransition">@null</item>
+    </style>
+    <style name="ScreenTransitionLoadingDialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:windowEnterAnimation">@null</item>
+        <item name="android:windowExitAnimation">@null</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+    <style name="TextAppearance.Compat.Notification.Info" parent="@android:style/TextAppearance.Material.Notification.Info" />
+    <style name="TextAppearance.Compat.Notification.Line2" parent="@style/TextAppearance.Compat.Notification.Info" />
+    <style name="TextAppearance.Compat.Notification.Title" parent="@android:style/TextAppearance.Material.Notification.Title" />
+    <style name="Theme.Hidden" parent="@android:style/Theme.DeviceDefault">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+    <style name="Theme.PlayCore.Transparent" parent="@android:style/Theme">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+    <style name="TransparentThemeLite" parent="@android:style/Theme">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+    <style name="WhiteRectangleAlertDialog" parent="@android:style/Theme.DeviceDefault.Light.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/popup_background_rectangle_corners</item>
+        <item name="android:windowMinWidthMajor">85.0%</item>
+        <item name="android:windowMinWidthMinor">85.0%</item>
+    </style>
+    <style name="blackBackgroundTheme" parent="@style/FBLiteThemeBase">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/black</item>
+    </style>
+    <style name="bottomIcon" parent="@style/icon">
+        <item name="android:layout_marginBottom">16.0dip</item>
+    </style>
+    <style name="captureButton">
+        <item name="android:layout_width">109.0dip</item>
+        <item name="android:layout_height">109.0dip</item>
+    </style>
+    <style name="darkModeTheme" parent="@style/FBLiteThemeBase">
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:statusBarColor">@android:color/black</item>
+    </style>
+    <style name="dialogWithUnrecommendedAction" parent="@android:style/Theme.DeviceDefault.Light.Dialog">
+        <item name="android:textColorPrimary">@color/gray_70</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:colorAccent">@color/blue_60</item>
+    </style>
+    <style name="fbliteFeedSeekBar" parent="@android:style/Widget.ProgressBar.Horizontal">
+        <item name="android:maxHeight">4.0dip</item>
+        <item name="android:minHeight">4.0dip</item>
+    </style>
+    <style name="focusIndicatorView">
+        <item name="android:layout_width">100.0dip</item>
+        <item name="android:layout_height">100.0dip</item>
+    </style>
+    <style name="icon">
+        <item name="android:layout_width">44.0dip</item>
+        <item name="android:layout_height">44.0dip</item>
+    </style>
+    <style name="mediaPickerFilterDropdown" parent="@android:style/Widget.ListView.DropDown">
+        <item name="android:divider">@color/white</item>
+        <item name="android:dividerHeight">0.0dip</item>
+    </style>
+    <style name="mediaPickerFilterTheme" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:dropDownListViewStyle">@style/mediaPickerFilterDropdown</item>
+    </style>
+    <style name="muteThreadButtonStyle" parent="@android:style/Widget.DeviceDefault.Button.Borderless">
+        <item name="android:minWidth">0.0dip</item>
+    </style>
+    <style name="muteThreadDialogTheme">
+        <item name="android:buttonStyle">@style/muteThreadButtonStyle</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+    <style name="nativeDialogStyle" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+    <style name="splashScreenTheme" parent="@style/FBLiteThemeBase">
+        <item name="android:windowBackground">@drawable/splash_screen</item>
+        <item name="android:statusBarColor">@android:color/black</item>
+    </style>
+    <style name="viewFinder">
+        <item name="android:paddingLeft">8.0dip</item>
+        <item name="android:paddingTop">8.0dip</item>
+        <item name="android:paddingRight">8.0dip</item>
+    </style>
+    <style name="whiteBackgroundTheme" parent="@style/FBLiteThemeBase">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:statusBarColor">@android:color/black</item>
+    </style>
+</resources>

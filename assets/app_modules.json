@@ -1,0 +1,305 @@
+{
+  "built_in": [],
+  "downloadable": [
+    {
+      "disabled": false,
+      "hash": "efa2152c1fe95c84a98126f39aff79c59848aa6547ba542953b7959ec4140d63",
+      "name": "audiencenetwork",
+      "requires_native": false
+    },
+    {
+      "disabled": false,
+      "hash": "4ae05582dea7ceba9074b41d950d71075120571814d6a005d52d0c7fc628ed14",
+      "name": "blokscamera",
+      "requires_native": false
+    },
+    {
+      "disabled": false,
+      "hash": "8cbbb1f4529cde0f42eeb66d704e5404e70d019c617197d5793979772f7ec9d7",
+      "name": "boost",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "bca701180d5fd9353ec29b2f29cf77d49045921fd40e30672c0bce46ebb9b230",
+      "name": "camera",
+      "requires_native": false
+    },
+    {
+      "disabled": false,
+      "hash": "3e48cd26a5d31af09d8369bf8aaeb6c7bb965fc500ea9a8951debb98c46f048d",
+      "name": "data1",
+      "requires_native": false
+    },
+    {
+      "disabled": false,
+      "hash": "335a590e6db3b001a2ad03e4c9a8cab94441c8ce06615a08ef7454446caf7ad4",
+      "name": "data1024",
+      "requires_native": false
+    },
+    {
+      "disabled": false,
+      "hash": "4d4a7dd372ae85eadcd150cdf4c90af994670dea8568d7764818d9abba201d09",
+      "name": "data128",
+      "requires_native": false
+    },
+    {
+      "disabled": false,
+      "hash": "f83991a749b95337a26f49e319a9c3616f11308c92069f16b5b5a150129c466b",
+      "name": "data2048",
+      "requires_native": false
+    },
+    {
+      "disabled": false,
+      "hash": "004f11297b311e92f05a2fbf55a5836e19a811ec68381764d7fafb7cba20086c",
+      "name": "data256",
+      "requires_native": false
+    },
+    {
+      "disabled": false,
+      "hash": "f3a4f4ef5dc0b6632140ce04363fd5e7a4732755a829001f67e4fdd7bd4980d5",
+      "name": "data512",
+      "requires_native": false
+    },
+    {
+      "disabled": false,
+      "hash": "af2e3941559b3a9d7e510720b0989f5d005eed336c0b453dc6435a5b60f8f4e4",
+      "name": "fizz",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "bf5fcffc7303d366d3541be7cc008aa858e93e71cb23dea29e5852d31d0c5b17",
+      "name": "heroplayer",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "02853b8995ffd6493f0da88108306ddf218c030669cc37c51a29e06a6900a94e",
+      "name": "idcapture",
+      "requires_native": false
+    },
+    {
+      "disabled": false,
+      "hash": "3973238eabccc75974f34f84f970b13eb23b2d60e69721ba405c99113c16a67e",
+      "name": "inappbrowser",
+      "requires_native": false
+    },
+    {
+      "disabled": false,
+      "hash": "5c189814d66aa199270d4eb2133db6f0635d997d3c2ce16e20316cd100796130",
+      "name": "libunwindstack",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "01cb832f8da24a80e0fe7a79a700a079ac5a8be8841a6c9d66e17920b2581453",
+      "name": "mediastreaming",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "cd55b47bcf7fe22d885ce3204a960adb407d82d21e92d872a6f5229e15a3067c",
+      "name": "mnshttp",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "1da1d56fc08d3ebbeaa8e571bd402299f185459950cd9010f6f8b81358111fa2",
+      "name": "msys",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "ec2a161865625a90b1b56eeee00bc19614320198dfc9cd49fce4cad297270c9e",
+      "name": "msysinfra",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "19e7f2031b47493b081d4e005ed6498899c9c1f7ac0e63f422aed608701ea192",
+      "name": "multisignalanrdetector",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "7445f2a8bd78c0e886191827d28ec4b89926936dfc3370ba5cf18c9c1317e67d",
+      "name": "profilo",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "adc5b3a9daed403d6b58eac01f0d9d5e56c688f8b55b7419465b082fb28944d8",
+      "name": "rtc",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "d23692614753b3c09d706744e07accc0722f617b60da208c07e70a122d034882",
+      "name": "s_272232193",
+      "requires_native": false
+    },
+    {
+      "disabled": false,
+      "hash": "3a83213c821bac1680a6cd7444111050666247750364c6b9c76fb38cba44bc07",
+      "name": "s_blokscamera_boost_idcapture_selfiecapture",
+      "requires_native": false
+    },
+    {
+      "disabled": false,
+      "hash": "96f92312472a72de3aa8f5f41afa37fb7d61cca060e4b97f5195b269344d7c90",
+      "name": "s_blokscamera_camera",
+      "requires_native": false
+    },
+    {
+      "disabled": false,
+      "hash": "0190ab963f323f40a8d779a9e405d38c0c66d58b000a932b69ff6508453e34e6",
+      "name": "s_blokscamera_idcapture_rtc_selfiecapture",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "69fef6a3ea197955ad3745b283adc8616954dd6b262f8bc6ca414178ae7ca5be",
+      "name": "s_blokscamera_idcapture_selfiecapture",
+      "requires_native": true
+    },
+    {
+      "disabled": true,
+      "hash": "",
+      "name": "s_boost_idcapture_mediastreaming_msysinfra",
+      "requires_native": false
+    },
+    {
+      "disabled": false,
+      "hash": "01bace2c6755ff8c13c5aec45734eca1d2a42ffd15876ad80869b3c92fb2dce6",
+      "name": "s_boost_msys",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "bbe3ff5966bab52f860a2bbd5a9a3e490d22a0ae0e7595d53028b77f57295a84",
+      "name": "s_boost_msysinfra",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "64530955d7b03f98e32bf008bf80490998b68ed4780554643ad93d3d60d5734b",
+      "name": "s_fizz_mnshttp_msys",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "20441c8d55fa9280c3a7161a4a72ced8b208fa12599d1d3e0bf47706ab5046ea",
+      "name": "s_fizz_msys",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "1b1f59ba207729b24406ec7b3b95b5b943155490d043d84736dc588028e152f7",
+      "name": "s_fizz_msysinfra",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "f2d21dd5c62942a84cf587c1cdedd715e6a026a998f838b7f03326e782ed5e95",
+      "name": "s_fizz_selfiecapture",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "665376b396516901f56c67865e725977431fe6e3cbaaa73f006fb40e32cf27fe",
+      "name": "s_heroplayer_rtc",
+      "requires_native": false
+    },
+    {
+      "disabled": true,
+      "hash": "",
+      "name": "s_idcapture_mediastreaming_msysinfra_profilo",
+      "requires_native": false
+    },
+    {
+      "disabled": false,
+      "hash": "2ab8ec9d7e41c716b98d4417849685f2be1e2a6d0050b9299a23f4ddb6ca5a3c",
+      "name": "s_idcapture_mediastreaming_rtc_selfiecapture",
+      "requires_native": false
+    },
+    {
+      "disabled": false,
+      "hash": "2f15c3d20580cfb5e4d2169aacf80559386953b52123c63ef511bc57a3a765f3",
+      "name": "s_idcapture_rtc_selfiecapture",
+      "requires_native": false
+    },
+    {
+      "disabled": false,
+      "hash": "60adb8a63704d003d21200114ec66504f72ef2f109781c02c06f5f9b228d1171",
+      "name": "s_idcapture_selfiecapture",
+      "requires_native": false
+    },
+    {
+      "disabled": false,
+      "hash": "b11ff770061fc5e1b2e8e92ad43187fe82742e3dd2fa27de2eba60822300d994",
+      "name": "s_libunwindstack_profilo",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "2204c884b41ac9825ff18569b3df7b9af7b221b67d868c19c48d16365bea8c15",
+      "name": "s_mediastreaming_msys_rtc",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "6c0de9f0b9a3224e4f4e33418d0179262cbd297731f63396595b42feb31a394f",
+      "name": "s_mediastreaming_msysinfra",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "68eb0d04e870a2c664d3232e21458571f1eb7899ede407bc779b7b74db0ee803",
+      "name": "s_mediastreaming_rtc",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "9c2935fdcf45ba4dad22d34ee7c4052161dfe106fb65dc09cdf9418926cfba6e",
+      "name": "s_mnshttp_msys_rtc",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "0a55bd0bb9583bf3de54caa703f8ba513143ce7986baddadfcd29d81bf658f81",
+      "name": "s_msys_rtc",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "a7970bb1a2f80da04474535204d33b05da17fa0f52d1e4e1d069cfcd029a6a61",
+      "name": "s_multisignalanrdetector_profilo",
+      "requires_native": true
+    },
+    {
+      "disabled": true,
+      "hash": "",
+      "name": "s_rtc_selfiecapture",
+      "requires_native": false
+    },
+    {
+      "disabled": false,
+      "hash": "111c8fe73d1b4235428f63e6c5911986ef38ae86eef5221e165b29b7a8fbdd19",
+      "name": "selfiecapture",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "c99a9fd7f1a6b9c657ff694893b1a84c42c409a379cffa0f5dbb9f28bc5b4c6e",
+      "name": "shared_fizz_ms_profilo",
+      "requires_native": true
+    },
+    {
+      "disabled": false,
+      "hash": "9457567baf1e701e861a37eb99d61638e757327b0b8276f1786ded480c1faefc",
+      "name": "uiqr",
+      "requires_native": false
+    }
+  ]
+}

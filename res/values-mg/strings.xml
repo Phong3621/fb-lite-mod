@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="__external__drag_handle_dismiss_description">Tsy miraharaha</string>
+    <string name="__external__external_app_interstitial_dialog_body">Manandrana manokatra app ivelany iray ilay tranonkala jerenao. Te hanohy ve ianao?</string>
+    <string name="__external__external_app_interstitial_dialog_title">"Miala amin'ny appnay ianao"</string>
+    <string name="__external__external_share_intent_label">"Hatao ao amin'i Lite"</string>
+    <string name="accessibility_link_role">Rohy</string>
+    <string name="audio_player_content_description">Mpamaky horonampeo</string>
+    <string name="dialog_cancel">Manafoana</string>
+    <string name="external_share_to_groups_intent_label">Ireo Vondronao</string>
+    <string name="external_share_to_messaging_intent_label">Fandefasan-kafatra</string>
+    <string name="external_share_to_story_intent_label">Storynao</string>
+</resources>

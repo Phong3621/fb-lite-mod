@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="__external__drag_handle_dismiss_description">Negeren</string>
+    <string name="__external__external_app_interstitial_dialog_body">De website die je bekijkt, probeert een externe app te openen. Wil je doorgaan?</string>
+    <string name="__external__external_app_interstitial_dialog_title">Je verlaat onze app</string>
+    <string name="__external__external_share_intent_label">Toevoegen aan Lite</string>
+    <string name="audio_player_content_description">Audiospeler</string>
+    <string name="common_google_play_services_unknown_issue">%1$s ondervindt problemen met Google Play-services. Probeer het opnieuw.</string>
+    <string name="dialog_cancel">Annuleren</string>
+    <string name="external_share_to_groups_intent_label">Je groepen</string>
+    <string name="external_share_to_messaging_intent_label">Chatten</string>
+    <string name="external_share_to_story_intent_label">Je verhaal</string>
+</resources>

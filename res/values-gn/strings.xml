@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="__external__drag_handle_dismiss_description">"Eipe'a"</string>
+    <string name="__external__external_app_interstitial_dialog_body">"Pe web renda rehecháva hína oñeha'ã oipe'a peteĩ app okapegua. Rehovesépa?"</string>
+    <string name="__external__external_app_interstitial_dialog_title">Resẽ hína ore app-gui</string>
+    <string name="__external__external_share_intent_label">Emoî Lite-pe</string>
+    <string name="audio_player_content_description">Audio reproductor</string>
+    <string name="dialog_cancel">Ehejánte</string>
+    <string name="dialog_ok">NÉÎ</string>
+    <string name="external_share_to_groups_intent_label">Nde atykuéra</string>
+    <string name="external_share_to_messaging_intent_label">Marandurã</string>
+    <string name="external_share_to_story_intent_label">Ne rembiasakue</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="__external__drag_handle_dismiss_description">تجاهل</string>
+    <string name="__external__external_app_interstitial_dialog_body">يحاول موقع الويب الذي تشاهده فتح تطبيق خارجي. هل ترغب في المتابعة؟</string>
+    <string name="__external__external_app_interstitial_dialog_title">أنت على وشك مغادرة تطبيقنا</string>
+    <string name="__external__external_share_intent_label">إضافة إلى Lite</string>
+    <string name="accessibility_link_role">رابط</string>
+    <string name="audio_player_content_description">مشغل المقطع الصوتي</string>
+    <string name="common_google_play_services_unknown_issue">‏لدى %1$s مشكلة في خدمات Google Play. يُرجى إعادة المحاولة.</string>
+    <string name="dialog_cancel">إلغاء</string>
+    <string name="dialog_ok">موافق</string>
+    <string name="external_share_to_groups_intent_label">مجموعاتك</string>
+    <string name="external_share_to_messaging_intent_label">المراسلات</string>
+    <string name="external_share_to_story_intent_label">قصتك</string>
+</resources>

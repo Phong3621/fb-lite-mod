@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="__external__drag_handle_dismiss_description">Afvis</string>
+    <string name="__external__external_app_interstitial_dialog_body">Websitet, du besøger, forsøger at åbne en ekstern app. Vil du fortsætte?</string>
+    <string name="__external__external_app_interstitial_dialog_title">Du er ved at forlade vores app</string>
+    <string name="__external__external_share_intent_label">Føj til Lite</string>
+    <string name="audio_player_content_description">Lydafspiller</string>
+    <string name="audio_player_percentage_description">%1$d %%</string>
+    <string name="common_google_play_services_unknown_issue">%1$s har problemer med Google Play-tjenester. Prøv igen.</string>
+    <string name="dialog_cancel">Annuller</string>
+    <string name="external_share_to_groups_intent_label">Dine grupper</string>
+    <string name="external_share_to_messaging_intent_label">Beskeder</string>
+    <string name="external_share_to_story_intent_label">Din story</string>
+</resources>

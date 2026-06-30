@@ -1,0 +1,33 @@
+version: 2.11.1
+apkFileName: facebook_lite_v514.0.0.7.104.apk
+isFrameworkApk: false
+usesFramework:
+  ids:
+  - 1
+  tag: null
+sdkInfo:
+  minSdkVersion: 21
+  targetSdkVersion: 36
+packageInfo:
+  forcedPackageId: 127
+  renameManifestPackage: null
+versionInfo:
+  versionCode: 515001135
+  versionName: 514.0.0.7.104
+sharedLibrary: false
+sparseResources: false
+compactEntries: false
+doNotCompress:
+- arsc
+- png
+- assets/cxx-resources/rtc/media/ml/custom_dnn_inference/VoiceActivityDetection/resources/light_vad_coeff.bin
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm
+- assets/fbt/default/strings.bin
+- assets/mc_lite_configs_and_params_list.bin
+- assets/mc_query_hash.bin
+- assets/native_deps.txt
+- assets/secondary-program-dex-jars/store-0.dex.spo
+- res/anim/slide_in_left.xml
+- res/drawable/data_saver_loading
+- res/raw/iabjs_platform_os_name_local_storage

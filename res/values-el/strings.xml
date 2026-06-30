@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="__external__drag_handle_dismiss_description">Απόρριψη</string>
+    <string name="__external__external_app_interstitial_dialog_body">Ο ιστότοπος που βλέπετε προσπαθεί να ανοίξει μια εξωτερική εφαρμογή. Θέλετε να συνεχίσετε;</string>
+    <string name="__external__external_app_interstitial_dialog_title">Αποχωρείτε από την εφαρμογή μας</string>
+    <string name="__external__external_share_intent_label">Προσθήκη στο Lite</string>
+    <string name="accessibility_link_role">Σύνδεσμος</string>
+    <string name="audio_player_content_description">Πρόγραμμα αναπαραγωγής ήχου</string>
+    <string name="common_google_play_services_unknown_issue">Η εφαρμογή %1$s αντιμετωπίζει κάποιο πρόβλημα με τις υπηρεσίες Google Play. Προσπαθήστε ξανά.</string>
+    <string name="dialog_cancel">Ακύρωση</string>
+    <string name="external_share_to_groups_intent_label">Οι ομάδες σας</string>
+    <string name="external_share_to_messaging_intent_label">Μηνύματα</string>
+    <string name="external_share_to_story_intent_label">Η ιστορία σας</string>
+</resources>

@@ -1,0 +1,15 @@
+# Build output
+/build/
+/original/
+
+# Temp files
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

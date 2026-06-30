@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="__external__drag_handle_dismiss_description">Balleessi</string>
+    <string name="__external__external_app_interstitial_dialog_body">Marsariitiin isin ilaalaa jirtan appilikeeshinii alarraa irratti banuuf yaalaa jira. Itti fufuu barbaadduu?</string>
+    <string name="__external__external_app_interstitial_dialog_title">Appilikeeshinii keenya keessaa bahaa jirtu</string>
+    <string name="__external__external_share_intent_label">"Lite'tti dabali"</string>
+    <string name="accessibility_link_role">Geessituu</string>
+    <string name="audio_player_content_description">Taphachiisaa sagalee</string>
+    <string name="dialog_cancel">Dhiisi</string>
+    <string name="dialog_ok">TOLE</string>
+    <string name="external_share_to_groups_intent_label">Gareewwanke</string>
+    <string name="external_share_to_messaging_intent_label">Dhamsergaa</string>
+    <string name="external_share_to_story_intent_label">Waayessaake</string>
+</resources>

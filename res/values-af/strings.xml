@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="__external__drag_handle_dismiss_description">Verwerp</string>
+    <string name="__external__external_app_interstitial_dialog_body">Hierdie webwerf waarna jy tans kyk probeer om ’n eksterne toepassing oop te maak. Wil jy voortgaan?</string>
+    <string name="__external__external_app_interstitial_dialog_title">Jy verlaat tans ons toepassing</string>
+    <string name="__external__external_share_intent_label">Voeg by Lite</string>
+    <string name="accessibility_link_role">Skakel</string>
+    <string name="audio_player_content_description">Oudiospeler</string>
+    <string name="common_google_play_services_unknown_issue">%1$s ondervind probleme met Google Play Dienste. Probeer asseblief weer.</string>
+    <string name="dialog_cancel">Kanselleer</string>
+    <string name="external_share_to_groups_intent_label">Jou groepe</string>
+    <string name="external_share_to_messaging_intent_label">Boodskapdiens</string>
+    <string name="external_share_to_story_intent_label">Jou storie</string>
+</resources>

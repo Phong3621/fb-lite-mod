@@ -1,0 +1,11 @@
+{
+  "assets/selfiecapture/armeabi-v7a/libeverythingmerged_selfiecapture.so": "5327ad9eb66e453374a150a0c37fe3fbd6d9b370b64612048eedd74f4cfb161d",
+  "assets/selfiecapture/libs.txt": "bbb7dbac1ce1d6218699bdb66a7d30fd1318c7ee4959b42ad6c21563337649ba",
+  "assets/selfiecapture/metadata.txt": "1794937d78ed498d6613f041c517a0c93148995f28d67421525307293d8a3120",
+  "assets/selfiecapture/store-0.dex.spo": "09fbaf8ded21be732295fdb2e81ba2ecf352fcdda30c4af4d877d1dd9518fef7",
+  "assets/selfiecapture/v14/face_detector_model.bin": "fb9e41aafbc073597a1c78200496d50e349bb1fa49063bf4fa3a1e7915d73c58",
+  "assets/selfiecapture/v14/face_tracker_model.bin": "4971a3d4e5d96772a6ed14af83bdf3672645d492c40dd029f330d439499d8334",
+  "assets/selfiecapture/v14/features_model.bin": "36c9dc6f371da6a87b6d80d3e0209a575c27520ec15e828b7f0066103d984c15",
+  "assets/selfiecapture/v14/pdm_multires.bin": "052c4fde170242899cec82a7c84d3ffb8aad168ffb5f75f9673e67a7c52ab7e0",
+  "assets/selfiecapture/x86/libeverythingmerged_selfiecapture.so": "5185d2d5d5866ceba2c74dcd6b5ea7d55c239303e097048430d8db45abe925cc"
+}

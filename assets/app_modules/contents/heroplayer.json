@@ -1,0 +1,9 @@
+{
+  "assets/heroplayer/armeabi-v7a/libeverythingmerged_heroplayer.so": "d1ba759b0d867f2dc86612f06da0a4b611f6811a8e9dad805d3c7566d07624b3",
+  "assets/heroplayer/libs.txt": "1b646cf14dec93e8d4dbfd11c72e6a72143dc5baee5a529375c1e5d6f9de7d3e",
+  "assets/heroplayer/metadata.txt": "c3142419f6cade3363487a7a5c46b25a5fd7707b5377f843031e9db3f4352297",
+  "assets/heroplayer/store-0.dex.spo": "39c22336b4a72f593c3e27675ff6f01ae900ac154067c35cf3cd8f91dc076298",
+  "assets/heroplayer/x86/libeverythingmerged_heroplayer.so": "287744525f96603ca784c02fa1981841e738f504f603d473081a3514573499d7",
+  "lib/armeabi-v7a/libgraphics-core.so": "a6069b29938322f3e01f09c3e49b9aa1f0d58f60d16fdda3a52622c7a9654308",
+  "lib/x86/libgraphics-core.so": "90ddac2f13ff6def9def3463076ee1f197cf9861de497e24ababa25951efe290"
+}

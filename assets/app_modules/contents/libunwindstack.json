@@ -1,0 +1,9 @@
+{
+  "assets/libunwindstack/armeabi-v7a/libunwindstack_binary.so": "714d2c3645a4d5342534158638d518c9a4b8ba6ec6896333e345b9c45a8bb82a",
+  "assets/libunwindstack/armeabi-v7a/libunwindstack_stream.so": "43871d023cdacf4d2b888651fbefaa35acd97e5b649141ecc60deb647c695b2f",
+  "assets/libunwindstack/libs.txt": "2cd7b11de67436f7d7f3c2e0b1fc2a9d2b34ccd4ab07aa449c02182dce9c0b44",
+  "assets/libunwindstack/metadata.txt": "04326d22b83a8c4b0ea9d3edc8ebc24aede3db215d7373b1f8d986d91193134b",
+  "assets/libunwindstack/store-0.dex.spo": "295afda252a7cd3062960841f2b29ba676aeddee3d20b6bea57b85cd579760ce",
+  "assets/libunwindstack/x86/libunwindstack_binary.so": "7cb14ce63817a7661cc1d785e58b4384aac6397dd8f43e3dae4676e87e3ec40b",
+  "assets/libunwindstack/x86/libunwindstack_stream.so": "e01b56eb9f2e922989b09ec0fc1f0fa3512a68f180232f697c5ca2d359f78fb7"
+}
